@@ -39,6 +39,7 @@ a {
     justify-content: space-between;
     padding-left: 0;
     list-style: none;
+    margin: 0;
     gap: 20px;
 
 }
