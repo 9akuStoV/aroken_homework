@@ -24,20 +24,24 @@
                 города. Новое просторное помещение оборудовано современными тренажёрами, зонами для групповых занятий
                 и отдыха, также сауной и бассейном.
             </p>
-            <p class="article__text article__mb">
+            <p class="article__text article__mb80">
                 Кроме того, в "FitLife" работают опытные тренеры, которые помогут составить индивидуальную программу
                 тренировок и диеты для достижения желаемых результатов. Клиенты могут также воспользоваться услугами
                 персональных тренировок и консультаций по здоровому образу жизни.
             </p>
-            <img class="article__img article__mb " src="./img/gym_img.jpg" alt="Тренажёрный зал с беговыми дорожками"
-                width="1220" height="512" loading="lazy"></img>
-
+            <!--
+            Так как по ходу развития проекта, понадобилась обёртка для изображения, то отступ применили к обёртке, так как это более логичное поведение. Изображение отвечает за свои свойства, а обёртка за позиционирование 
+            -->
+            <div class="article__decor-wrapper article__decor-wrapper--img article__mb80">
+                <img class="article__img" src="./img/gym_img.jpg" alt="Тренажёрный зал с беговыми дорожками"
+                    width="1220" height="512" loading="lazy"></img>
+            </div>
             <h2 class="article__title article__title--medium">Групповые занятия</h2>
             <p class="article__text">
                 В новом филиале «Fit.Studio» будут проводиться различные групповые занятия. Каждый
                 клиент сможет подобрать подходящий ему вид занятий и найти комфортную среду для тренировок.
             </p>
-            <ul class="article__list article__text article__mb">
+            <ul class="article__list article__text article__mb80">
                 <li class="article__item">Йога</li>
                 <li class="article__item">Пилатес</li>
                 <li class="article__item">Аэробика</li>
@@ -46,9 +50,15 @@
             </ul>
 
             <h2 class="article__title article__title--medium">Обзор нового филиала</h2>
-            <video class="article__video" src="./videos/gym-video.mp4" width="1220" height="686" controls></video>
+
+            <div class="article__decor-wrapper article__decor-wrapper--video article__mb40">
+
+                <button class="article__play-button" type="button"></button>
+                <video class="article__video" src="./videos/gym-video.mp4" width="1220" height="686" controls></video>
+            </div>
             <p class="article__text">Приглашаем всех желающих посетить новый филиал фитнес клуба "FitLife" и начать
-                заботиться о своем здоровье и фитнесе прямо сейчас!</p>
+                заботиться о своем здоровье и фитнесе прямо сейчас!
+            </p>
         </div>
     </article>
 </body>
