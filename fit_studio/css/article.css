@@ -54,25 +54,84 @@ p {
     color: #535755;
 }
 
-.article__mb {
+.article__mb40 {
+    margin-bottom: 40px;
+}
+
+.article__mb80 {
     margin-bottom: 80px;
 }
 
-/* Тянем изобюражения и видео на 100% от родителя */
+
+.article__decor-wrapper {
+    position: relative;
+}
+
+.article__decor-wrapper::before {
+    content: '';
+    background: url(../img/decor_icon.svg) no-repeat;
+    width: 528px;
+    height: 48px;
+    position: absolute;
+    z-index: -1;
+}
+
+.article__decor-wrapper--img::before {
+    left: -350px;
+    top: 100px;
+}
+
+.article__decor-wrapper--video::before {
+    right: -350px;
+    bottom: 136px;
+}
+
+/* Тянем изображения и видео на 100% от родителя 
+В диве у картинки есть отступ, насколько помню это из-за инлайн поведения, убираем его прописав блочное поведение
+*/
 .article__img,
 .article__video {
     width: 100%;
+    display: block;
 }
 
 .article__list {
     margin-top: 0;
     padding-left: 16px;
+    list-style: none;
 }
 
 .article__item:not(:last-child) {
     margin-bottom: 12px;
 }
 
-.article__video {
-    margin-bottom: 40px;
+.article__item {
+    position: relative;
+}
+
+.article__item::before {
+    position: absolute;
+    left: -16px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    display: inline-block;
+    content: "";
+    width: 8px;
+    height: 8px;
+    background-color: #3596ed;
+}
+
+.article__play-button {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    padding: 0;
+    border: none;
+    background: url("../img/play_icon.svg") no-repeat 56% 50% #3596ed;
+    cursor: pointer;
 }
