@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+form {
+  border: 1px solid #000;
+  border-radius: 5px;
+  max-width: 400px;
+  width: 100%;
+  padding: 30px;
+}
+
+.form_title {
+  margin-bottom: 15px;
+  font-size: 1.1em;
+  font-weight: 700;
+  padding: 0;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+}
+
+.input,
+.textarea {
+  display: block;
+  margin-bottom: 20px;
+  width: 100%;
+  padding: 5px;
+}
+.input:disabled,
+.textarea:disabled,
+.checkbox_input:disabled::after,
+.checkbox_input:disabled + label {
+  opacity: 0.3;
+  cursor: default;
+}
+/* Лейбл у чекбокса, теперь сработает только если попасть в надпись, а не где-то на прямой линии за надписью */
+.label {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+  max-height: 200px;
+}
+/* appearance не заменяет .visually-hidden с его набором свойств. А просто убирает обёртку, чтобы натянуть свою. Элемент доступен клавиатурой и скринридером. 
+.visually-hidden убирает с экрана, но оставляет в DOM и скринридер его видит */
+.checkbox_input {
+  appearance: none;
+  position: absolute;
+}
+/* браузер отрисовывал, поэтому убрал */
+.checkbox_input:focus,
+.checkbox_input:focus-visible {
+  outline: none;
+}
+
+.checkbox_input::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #333;
+  border-radius: 4px;
+  cursor: pointer;
+  /* margin-left: -22px; */
+}
+
+.checkbox_input:checked:after {
+  background: url("../image/check_icon.svg") #3071d3 no-repeat center;
+}
+
+.checkbox_label,
+button {
+  cursor: pointer;
+  padding-left: 22px;
+}
+
+.button {
+  padding: 6px 18px;
+  border-radius: 6px;
+  border: none;
+  background-color: #3071d3;
+  color: #fff;
+  transition: opacity 0.3s;
+}
+
+.button:hover {
+  opacity: 0.85;
+}
+.button:not(:disabled):active {
+  background-color: #19478b;
+}
+
+.button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+.button:focus-visible,
+.checkbox_input:focus-visible::after {
+  outline: 2px solid #3071d3;
+  outline-offset: 1px;
+}
