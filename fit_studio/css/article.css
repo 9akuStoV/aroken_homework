@@ -7,7 +7,7 @@
 /* любой фиксированный размер это ред флаг, кроме иконок */
 .article__title {
   max-width: 596px;
-  font-family: Oswald;
+  font-family: "Oswald", sans-serif;
   font-weight: 600;
   line-height: 115%;
   text-transform: uppercase;
