@@ -1,66 +1,154 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fit Studio - Открытие нового филиала</title>
-    <link rel="stylesheet" href="./css/normalize.css">
-    <link rel="stylesheet" href="./css/fonts.css">
-    <link rel="stylesheet" href="./css/article.css">
-</head>
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/fonts.css" />
+    <link rel="stylesheet" href="./css/globals.css" />
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/article.css" />
+    <link rel="stylesheet" href="./css/footer.css" />
+    <link
+      rel="icon"
+      href="./img/favicon.svg"
+      sizes="128x128"
+      type="image/svg+xml"
+    />
+  </head>
 
-<body>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <a href="/"
+            ><img
+              src="./img/logo_icon.svg"
+              width="84"
+              height="45"
+              alt="Логотип Fit Studio"
+            />
+          </a>
+          <div class="phone">
+            <p class="phone__text">Первое посещение бесплатно</p>
+            <a href="tel:+79282822882" class="phone__link"
+              >+7 (928) 282-28-82</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
     <!--
     article это самостоятельный контент который может быть использован где угодно, как самостоятельная единица
     В данной вёрстке артикл используется для всего контента статьи, так как если её вырвать из контекста, она всё равно останется статьёй 
     -->
     <article class="article">
-        <div class="container">
-            <h1 class="article__title article__title--large">Открытие нового филиала в центре города!</h1>
-            <p class="article__text">
-                Фитнес клуб «Fit.Studio» рад сообщить об открытии нового филиала в центре города. Новый клуб расположен
-                в удобном месте, рядом с остановками общественного транспорта, что делает его доступным для всех жителей
-                города. Новое просторное помещение оборудовано современными тренажёрами, зонами для групповых занятий
-                и отдыха, также сауной и бассейном.
-            </p>
-            <p class="article__text article__mb80">
-                Кроме того, в "FitLife" работают опытные тренеры, которые помогут составить индивидуальную программу
-                тренировок и диеты для достижения желаемых результатов. Клиенты могут также воспользоваться услугами
-                персональных тренировок и консультаций по здоровому образу жизни.
-            </p>
-            <!--
+      <div class="container">
+        <h1 class="article__title article__title--large">
+          Открытие нового филиала в центре города!
+        </h1>
+        <p class="article__text">
+          Фитнес клуб «Fit.Studio» рад сообщить об открытии нового филиала в
+          центре города. Новый клуб расположен в удобном месте, рядом с
+          остановками общественного транспорта, что делает его доступным для
+          всех жителей города. Новое просторное помещение оборудовано
+          современными тренажёрами, зонами для групповых занятий и отдыха, также
+          сауной и бассейном.
+        </p>
+        <p class="article__text article__mb80">
+          Кроме того, в "FitLife" работают опытные тренеры, которые помогут
+          составить индивидуальную программу тренировок и диеты для достижения
+          желаемых результатов. Клиенты могут также воспользоваться услугами
+          персональных тренировок и консультаций по здоровому образу жизни.
+        </p>
+        <!--
             Так как по ходу развития проекта, понадобилась обёртка для изображения, то отступ применили к обёртке, так как это более логичное поведение. Изображение отвечает за свои свойства, а обёртка за позиционирование 
             -->
-            <div class="article__decor-wrapper article__decor-wrapper--img article__mb80">
-                <img class="article__img" src="./img/gym_img.jpg" alt="Тренажёрный зал с беговыми дорожками"
-                    width="1220" height="512" loading="lazy"></img>
-            </div>
-            <h2 class="article__title article__title--medium">Групповые занятия</h2>
-            <p class="article__text">
-                В новом филиале «Fit.Studio» будут проводиться различные групповые занятия. Каждый
-                клиент сможет подобрать подходящий ему вид занятий и найти комфортную среду для тренировок.
-            </p>
-            <ul class="article__list article__text article__mb80">
-                <li class="article__item">Йога</li>
-                <li class="article__item">Пилатес</li>
-                <li class="article__item">Аэробика</li>
-                <li class="article__item">Танцы</li>
-                <li class="article__item">Силовые тренировки</li>
-            </ul>
-
-            <h2 class="article__title article__title--medium">Обзор нового филиала</h2>
-
-            <div class="article__decor-wrapper article__decor-wrapper--video article__mb40">
-
-                <button class="article__play-button" type="button"></button>
-                <video class="article__video" src="./videos/gym-video.mp4" width="1220" height="686" controls></video>
-            </div>
-            <p class="article__text">Приглашаем всех желающих посетить новый филиал фитнес клуба "FitLife" и начать
-                заботиться о своем здоровье и фитнесе прямо сейчас!
-            </p>
+        <div
+          class="article__decor-wrapper article__decor-wrapper--img article__mb80"
+        >
+          <img
+            class="article__img"
+            src="./img/gym_img.jpg"
+            alt="Тренажёрный зал с беговыми дорожками"
+            width="1220"
+            height="512"
+            loading="lazy"
+          />
         </div>
-    </article>
-</body>
+        <h2 class="article__title article__title--medium">Групповые занятия</h2>
+        <p class="article__text">
+          В новом филиале «Fit.Studio» будут проводиться различные групповые
+          занятия. Каждый клиент сможет подобрать подходящий ему вид занятий и
+          найти комфортную среду для тренировок.
+        </p>
+        <ul class="article__list article__text article__mb80">
+          <li class="article__item">Йога</li>
+          <li class="article__item">Пилатес</li>
+          <li class="article__item">Аэробика</li>
+          <li class="article__item">Танцы</li>
+          <li class="article__item">Силовые тренировки</li>
+        </ul>
 
+        <h2 class="article__title article__title--medium">
+          Обзор нового филиала
+        </h2>
+
+        <div
+          class="article__decor-wrapper article__decor-wrapper--video article__mb40"
+        >
+          <button class="article__play-button" type="button"></button>
+          <video
+            class="article__video"
+            src="./videos/gym-video.mp4"
+            width="1220"
+            height="686"
+            controls
+          ></video>
+        </div>
+        <p class="article__text">
+          Приглашаем всех желающих посетить новый филиал фитнес клуба "FitLife"
+          и начать заботиться о своем здоровье и фитнесе прямо сейчас!
+        </p>
+      </div>
+    </article>
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="container">
+          <a href="/"
+            ><img
+              class="footer__logo"
+              src="./img/logo_icon.svg"
+              width="84"
+              height="45"
+              alt="Логотип Fit Studio"
+            />
+          </a>
+          <nav class="footer__nav">
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Клубы</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Тренировки</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Абонементы</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Программа лояльности</a>
+              </li>
+              <li class="footer__nav-item">
+                <a class="footer__nav-link" href="#">Контакты</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="container">
+        <p class="copyright">&copy; Copyright. Все права защищены</p>
+      </div>
+    </footer>
+  </body>
 </html>
