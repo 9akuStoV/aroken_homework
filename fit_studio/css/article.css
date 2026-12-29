@@ -93,4 +93,12 @@
   border: none;
   background: url("../img/play_icon.svg") no-repeat 56% 50% #3596ed;
   cursor: pointer;
+  transition: background-color 0.3s;
+}
+.article__play-button:hover {
+  background-color: #349af3;
+}
+
+.article__play-button:not(:disabled):active {
+  background-color: #2b7bc2;
 }
