@@ -28,10 +28,26 @@ a {
   text-decoration: none;
 }
 
+/* любой фиксированный размер это ред флаг, кроме иконок */
 .container {
   max-width: 1250px;
   margin: 0 auto;
   padding: 0 15px;
+}
+
+.title {
+  max-width: 596px;
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  line-height: 115%;
+  text-transform: uppercase;
+  color: #2c332f;
+  margin-bottom: 40px;
+  font-size: 48px;
+}
+
+.title--medium {
+  font-size: 36px;
 }
 
 .text {
@@ -40,6 +56,13 @@ a {
   color: #535755;
 }
 
+.text__sub {
+  font-weight: 300;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #858e8a;
+}
 .button {
   display: inline-block;
   padding: 19px 32px;
@@ -56,4 +79,8 @@ a {
 
 .button:hover {
   opacity: 0.85;
+}
+
+.section {
+  margin-bottom: 140px;
 }
