@@ -10,10 +10,10 @@
   line-height: 130%;
   color: #535755;
 }
-.article__text:last-child {
-  margin-bottom: 0;
-}
 
+.article__mb0 {
+  margin-bottom: 0px;
+}
 .article__mb40 {
   margin-bottom: 40px;
 }
@@ -26,31 +26,29 @@
   position: relative;
 }
 
-.article__decor-wrapper::before {
+/* .article__decor-wrapper::before {
   content: "";
   background: url(../img/decor_icon.svg) no-repeat;
   width: 528px;
   height: 48px;
   position: absolute;
   z-index: -1;
-}
+} */
 
-.article__decor-wrapper--img::before {
-  left: -350px;
+.article__decor-wrapper--img::after {
+  left: 0px;
   top: 100px;
 }
 
-.article__decor-wrapper--video::before {
-  right: -350px;
+.article__decor-wrapper--video::after {
+  right: 0px;
   bottom: 136px;
 }
 
 /* Тянем изображения и видео на 100% от родителя 
 В диве у картинки есть отступ, насколько помню это из-за инлайн поведения, убираем его прописав блочное поведение
 */
-.article__img,
 .article__video {
-  width: 100%;
   display: block;
 }
 
@@ -72,6 +70,8 @@
   position: absolute;
   left: -16px;
   top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
   transform: translateY(-50%);
   border-radius: 50%;
   display: inline-block;
@@ -85,6 +85,8 @@
   position: absolute;
   left: 50%;
   top: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
   width: 60px;
   height: 60px;
@@ -93,6 +95,7 @@
   border: none;
   background: url("../img/play_icon.svg") no-repeat 56% 50% #3596ed;
   cursor: pointer;
+  -webkit-transition: background-color 0.3s;
   transition: background-color 0.3s;
 }
 .article__play-button:hover {
@@ -101,4 +104,33 @@
 
 .article__play-button:not(:disabled):active {
   background-color: #2b7bc2;
+}
+
+@media (width <= 768px) {
+  .article__decor-wrapper::after {
+    display: none;
+  }
+
+  .article__mb80 {
+    margin-bottom: 60px;
+  }
+}
+@media (width <= 576px) {
+  .article {
+    padding-top: 60px;
+    padding-bottom: 80px;
+  }
+
+  .article__mb80 {
+    margin-bottom: 40px;
+  }
+
+  .article__mb40 {
+    margin-bottom: 30px;
+  }
+
+  .article__play-button {
+    width: 50px;
+    height: 50px;
+  }
 }
